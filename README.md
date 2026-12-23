@@ -35,11 +35,10 @@ itinéraires gratuitement, et un modèle à télécharger (environ 2,7 Go) perme
 
 ## Vidéo de démonstration
 
-[Voir la vidéo en ligne](https://warnonphilippe.github.io/plan-rando-demo/) (2 min 12, sans son), ou télécharger
+[Voir la vidéo en ligne](https://warnonphilippe.github.io/plan-rando-demo/) (2 min, sans son), ou télécharger
 [plan-rando-linkedin.mp4](plan-rando-linkedin.mp4).
 
-Elle a été enregistrée en décembre 2026 avec une version antérieure à la 1.9, qui utilisait encore Komoot pour calculer
-des itinéraires et partageonslaforet.be pour les chasses. Ce n'est plus le cas.
+Elle a été enregistrée en décembre 2026 avec la version 1.9.1.
 
 ## À savoir
 
