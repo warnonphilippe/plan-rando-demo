@@ -5,12 +5,12 @@ en évitant les territoires où une chasse est annoncée en Wallonie. On décrit
 30 km au départ de Marche-en-Famenne, avec beaucoup de sentiers », puis on retouche le tracé en discutant avec
 l'assistant ou directement sur la carte.
 
-## Télécharger la version 1.9.2
+## Télécharger la version 1.9.3
 
 | Système | Fichier |
 |---|---|
-| Mac à puce Apple, macOS 13 ou plus récent | [Plan-Rando-1.9.2-arm64.dmg](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.2/Plan-Rando-1.9.2-arm64.dmg) |
-| Windows 64 bits | [Plan-Rando-Setup-1.9.2-x64.exe](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.2/Plan-Rando-Setup-1.9.2-x64.exe) |
+| Mac à puce Apple, macOS 13 ou plus récent | [Plan-Rando-1.9.3-arm64.dmg](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.3/Plan-Rando-1.9.3-arm64.dmg) |
+| Windows 64 bits | [Plan-Rando-Setup-1.9.3-x64.exe](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.3/Plan-Rando-Setup-1.9.3-x64.exe) |
 
 La version Mac est notarisée par Apple. L'installeur Windows n'est pas signé : au premier lancement, SmartScreen affiche
 un avertissement. Choisissez « Informations complémentaires », puis « Exécuter quand même ».
@@ -47,7 +47,8 @@ Elle a été enregistrée en décembre 2026 avec la version 1.9.1.
 - **Données de chasse indicatives :** elles peuvent être incomplètes. Respectez toujours les panneaux et les fermetures
   sur place, et vérifiez l'itinéraire avant de partir.
 - **Vie privée :** pas de compte, pas de publicité, et rien n'est envoyé à l'auteur. L'application appelle directement les
-  services dont elle a besoin (cartes, calcul, météo, assistant).
+  services dont elle a besoin (cartes, calcul, météo, assistant). Elle lit aussi le fichier
+  [config.json](config.json) de ce dépôt, qui permet de changer ou de suspendre le service de recherche d'adresse.
 - **Licence :** gratuit pour un usage non commercial
   ([PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)). Ce dépôt ne contient pas le
   code source. Les licences des composants tiers sont livrées avec l'application.
