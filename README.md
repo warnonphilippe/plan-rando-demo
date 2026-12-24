@@ -5,12 +5,12 @@ en évitant les territoires où une chasse est annoncée en Wallonie. On décrit
 30 km au départ de Marche-en-Famenne, avec beaucoup de sentiers », puis on retouche le tracé en discutant avec
 l'assistant ou directement sur la carte.
 
-## Télécharger la version 1.9.1
+## Télécharger la version 1.9.2
 
 | Système | Fichier |
 |---|---|
-| Mac à puce Apple, macOS 13 ou plus récent | [Plan-Rando-1.9.1-arm64.dmg](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.1/Plan-Rando-1.9.1-arm64.dmg) |
-| Windows 64 bits | [Plan-Rando-Setup-1.9.1-x64.exe](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.1/Plan-Rando-Setup-1.9.1-x64.exe) |
+| Mac à puce Apple, macOS 13 ou plus récent | [Plan-Rando-1.9.2-arm64.dmg](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.2/Plan-Rando-1.9.2-arm64.dmg) |
+| Windows 64 bits | [Plan-Rando-Setup-1.9.2-x64.exe](https://github.com/warnonphilippe/plan-rando-demo/releases/download/v1.9.2/Plan-Rando-Setup-1.9.2-x64.exe) |
 
 La version Mac est notarisée par Apple. L'installeur Windows n'est pas signé : au premier lancement, SmartScreen affiche
 un avertissement. Choisissez « Informations complémentaires », puis « Exécuter quand même ».
@@ -24,6 +24,8 @@ Les nouveautés et les empreintes des fichiers sont sur la
 - Évitement des territoires de chasse annoncés ce jour-là en Wallonie. En France, seule la saison de chasse est signalée.
 - Espaces naturels et zones sensibles pour la faune en Wallonie et en France, contournées sur demande.
 - Part de sentiers, de gravier et d'asphalte, profil coloré par pente, état du sol après la pluie, météo et vent.
+- RAVeL et Véloroutes de Wallonie affichés sur la carte ; avec une clé Claude ou OpenAI, l'assistant peut y faire passer le
+  parcours.
 - Points d'eau, cafés et abris le long du parcours.
 - Road-book PDF et exports GPX, KML, TCX et GeoJSON.
 
@@ -54,8 +56,8 @@ Elle a été enregistrée en décembre 2026 avec la version 1.9.1.
 ## Crédits
 
 Cartes et itinéraires : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright) (ODbL), fond de carte
-[CyclOSM](https://www.cyclosm.org/), calcul [BRouter](https://brouter.de/brouter/). Chasse et espaces naturels de Wallonie :
-[Service public de Wallonie](https://geoportail.wallonie.be) (CC BY 4.0). Espaces naturels en France : IGN – PatriNat (INPN)
-et Biodiv'Sports (LPO). Météo : [Open-Meteo](https://open-meteo.com) (CC BY 4.0).
+[CyclOSM](https://www.cyclosm.org/), calcul [BRouter](https://brouter.de/brouter/). Chasse, espaces naturels, RAVeL et
+Véloroutes de Wallonie : [Service public de Wallonie](https://geoportail.wallonie.be) (CC BY 4.0). Espaces naturels
+en France : IGN – PatriNat (INPN) et Biodiv'Sports (LPO). Météo : [Open-Meteo](https://open-meteo.com) (CC BY 4.0).
 
 Plan Rando n'est affilié ni à Komoot, ni à Strava, ni à Garmin, ni à Anthropic, ni à OpenAI.
